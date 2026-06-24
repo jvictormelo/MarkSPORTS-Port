@@ -22,6 +22,9 @@ return new class extends Migration
             $table->integer('quantity')->nullable();
 
             $table->string('img');
+            $table->foreignId('user_id')
+                ->constrained()
+                ->cascadeOnDelete();
 
             $table->timestamps();
         });
